@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#fdf8f0"/>
+  <ellipse cx="200" cy="180" rx="148" ry="28" fill="rgba(0,0,0,0.05)"/>
+  <path d="M60 160 Q200 60 340 160 Q340 210 200 220 Q60 210 60 160Z" fill="#e8a84a"/>
+  <path d="M65 162 Q200 65 335 162 Q335 205 200 215 Q65 205 65 162Z" fill="#f0bc60"/>
+  <path d="M60 160 Q200 60 340 160" fill="none" stroke="#c88030" stroke-width="3"/>
+  <ellipse cx="120" cy="168" rx="5" ry="4" fill="#c88030"/>
+  <ellipse cx="145" cy="158" rx="5" ry="4" fill="#c88030"/>
+  <ellipse cx="172" cy="152" rx="5" ry="4" fill="#c88030"/>
+  <ellipse cx="200" cy="148" rx="5" ry="4" fill="#c88030"/>
+  <ellipse cx="228" cy="152" rx="5" ry="4" fill="#c88030"/>
+  <ellipse cx="255" cy="158" rx="5" ry="4" fill="#c88030"/>
+  <ellipse cx="280" cy="168" rx="5" ry="4" fill="#c88030"/>
+  <ellipse cx="200" cy="200" rx="8" ry="5" fill="#c84040" opacity="0.7"/>
+  <ellipse cx="165" cy="195" rx="6" ry="4" fill="#c84040" opacity="0.6"/>
+  <ellipse cx="235" cy="195" rx="6" ry="4" fill="#c84040" opacity="0.6"/>
+  <path d="M65 162 Q200 65 335 162" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+  <text x="200" y="272" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#a07040" letter-spacing="2">BAKED FRESH</text>
+</svg>

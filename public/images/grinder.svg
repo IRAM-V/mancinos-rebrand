@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#f8f4ee"/>
+  <ellipse cx="200" cy="175" rx="150" ry="30" fill="rgba(0,0,0,0.06)"/>
+  <rect x="68" y="130" width="264" height="55" rx="8" fill="#c8882a"/>
+  <rect x="62" y="118" width="276" height="28" rx="6" fill="#e8c87a"/>
+  <rect x="70" y="125" width="260" height="22" rx="5" fill="#f0d48a"/>
+  <rect x="72" y="148" width="256" height="30" rx="0" fill="#d4752a"/>
+  <rect x="80" y="150" width="30" height="24" rx="2" fill="#e8a040"/>
+  <rect x="118" y="150" width="25" height="24" rx="2" fill="#d4692a"/>
+  <rect x="150" y="150" width="35" height="24" rx="2" fill="#c84040"/>
+  <rect x="192" y="150" width="28" height="24" rx="2" fill="#e8a040"/>
+  <rect x="228" y="150" width="32" height="24" rx="2" fill="#d4692a"/>
+  <rect x="268" y="150" width="28" height="24" rx="2" fill="#c84040"/>
+  <rect x="300" y="150" width="28" height="24" rx="2" fill="#e8a040"/>
+  <rect x="68" y="178" width="264" height="18" rx="6" fill="#c8882a"/>
+  <ellipse cx="200" cy="125" rx="138" ry="8" fill="rgba(255,255,255,0.3)"/>
+  <text x="200" y="272" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#a07040" letter-spacing="2">MADE TO ORDER</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#f4f9f0"/>
+  <ellipse cx="200" cy="185" rx="145" ry="25" fill="rgba(0,0,0,0.05)"/>
+  <ellipse cx="200" cy="175" rx="140" ry="55" fill="#e8e0d0"/>
+  <ellipse cx="200" cy="168" rx="132" ry="50" fill="#f0e8d8"/>
+  <ellipse cx="170" cy="155" rx="28" ry="18" fill="#5a9a30" transform="rotate(-15 170 155)"/>
+  <ellipse cx="210" cy="148" rx="24" ry="16" fill="#6aaa3a" transform="rotate(10 210 148)"/>
+  <ellipse cx="245" cy="158" rx="26" ry="17" fill="#4a8a28" transform="rotate(-8 245 158)"/>
+  <ellipse cx="155" cy="168" rx="22" ry="15" fill="#5a9a30" transform="rotate(20 155 168)"/>
+  <ellipse cx="232" cy="172" rx="24" ry="15" fill="#6aaa3a" transform="rotate(-12 232 172)"/>
+  <circle cx="188" cy="158" r="10" fill="#e84040" opacity="0.9"/>
+  <circle cx="222" cy="165" r="9" fill="#e84040" opacity="0.9"/>
+  <circle cx="170" cy="175" r="8" fill="#e84040" opacity="0.8"/>
+  <ellipse cx="200" cy="165" rx="18" ry="10" fill="#f5e878" opacity="0.8"/>
+  <ellipse cx="168" cy="162" rx="10" ry="6" fill="#f0f0f0" opacity="0.9"/>
+  <ellipse cx="232" cy="158" rx="10" ry="6" fill="#f0f0f0" opacity="0.9"/>
+  <text x="200" y="272" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#5a8a30" letter-spacing="2">CRISP & FRESH</text>
+</svg>

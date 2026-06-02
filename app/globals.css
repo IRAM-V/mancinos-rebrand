@@ -1,17 +1,18 @@
 @import "tailwindcss";
 
 :root {
-  --black:    #0d0d0d;
-  --dark:     #141414;
-  --dark-2:   #1c1c1c;
-  --dark-3:   #242424;
+  --white:    #ffffff;
+  --off-white:#fafaf8;
+  --light:    #f4f1ec;
+  --light-2:  #ede9e1;
+  --border:   #e0dbd0;
   --red:      #c41e2a;
   --red-light:#e02535;
-  --cream:    #f5f0e8;
-  --bone:     #e8e0d0;
-  --gold:     #c8922a;
-  --muted:    #888880;
-  --muted-2:  #555550;
+  --dark:     #1a1a1a;
+  --dark-2:   #2d2d2d;
+  --muted:    #7a7570;
+  --muted-2:  #a09890;
+  --gold:     #b07d2a;
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -19,21 +20,11 @@
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 
 body {
-  background: var(--black);
-  color: var(--cream);
+  background: var(--white);
+  color: var(--dark);
   font-family: Georgia, 'Times New Roman', serif;
   overflow-x: hidden;
   overflow-y: auto;
-}
-
-/* Subtle grain */
-body::after {
-  content: '';
-  position: fixed;
-  inset: 0;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.025'/%3E%3C/svg%3E");
-  pointer-events: none;
-  z-index: 9998;
 }
 
 .font-display { font-family: 'Playfair Display', Georgia, serif; }
@@ -70,27 +61,27 @@ body::after {
 .btn-outline {
   display: inline-block;
   background: transparent;
-  color: #fff;
+  color: var(--dark);
   font-family: 'Lato', Arial, sans-serif;
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   padding: 0.9rem 2.2rem;
-  border: 2px solid rgba(255,255,255,0.4);
+  border: 2px solid var(--dark);
   cursor: pointer;
   text-decoration: none;
-  transition: border-color 0.2s, transform 0.15s;
+  transition: all 0.2s;
   white-space: nowrap;
 }
-.btn-outline:hover { border-color: #fff; transform: translateY(-2px); }
+.btn-outline:hover { background: var(--dark); color: #fff; transform: translateY(-2px); }
 
 .card {
-  background: var(--dark-2);
-  border: 1px solid rgba(255,255,255,0.06);
-  transition: border-color 0.25s, transform 0.25s;
+  background: var(--white);
+  border: 1px solid var(--border);
+  transition: border-color 0.25s, transform 0.25s, box-shadow 0.25s;
 }
-.card:hover { border-color: rgba(196,30,42,0.4); transform: translateY(-3px); }
+.card:hover { border-color: var(--red); transform: translateY(-3px); box-shadow: 0 8px 32px rgba(0,0,0,0.08); }
 
 .container-xl { max-width: 1200px; margin: 0 auto; width: 100%; }
 .container-lg  { max-width:  960px; margin: 0 auto; width: 100%; }
@@ -100,9 +91,9 @@ body::after {
 @media (min-width: 768px) { .grid-2 { grid-template-columns: 1fr 1fr; gap: 4rem; } }
 
 .footer-link { color: var(--muted); font-size: 0.875rem; text-decoration: none; transition: color 0.2s; font-family: 'Lato', sans-serif; }
-.footer-link:hover { color: #fff; }
+.footer-link:hover { color: var(--red); }
 
 ::-webkit-scrollbar { width: 5px; }
-::-webkit-scrollbar-track { background: var(--black); }
+::-webkit-scrollbar-track { background: var(--light); }
 ::-webkit-scrollbar-thumb { background: var(--red); border-radius: 3px; }
 ::selection { background: var(--red); color: #fff; }

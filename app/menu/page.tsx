@@ -1,10 +1,11 @@
 import Link from "next/link";
+import Image from "next/image";
 
 const ORDER_URL = "https://mancinospizzagrinderscolumbus.com";
 
 const sections = [
   {
-    id: "pizza", title: "Pizza", emoji: "🍕", desc: "Classic cheese or create your own. All sizes available.",
+    id: "pizza", title: "Pizza", emoji: "🍕", img: "/images/pizza.svg", desc: "Classic cheese or create your own. All sizes available.",
     items: [
       { name: "Cheese Pizza", price: "$5.00", desc: "Classic cheese or create your own." },
       { name: "One Topping", price: "$5.75", desc: "" },
@@ -16,7 +17,7 @@ const sections = [
     ],
   },
   {
-    id: "signature", title: "Signature Pizzas", emoji: "⭐", desc: "Chef-crafted combinations we're famous for.",
+    id: "signature", title: "Signature Pizzas", emoji: "⭐", img: "/images/pizza.svg", desc: "Chef-crafted combinations we're famous for.",
     items: [
       { name: "Mancino's Pride", price: "$8.25", desc: "Pepperoni, ham, sausage, mushrooms, green peppers, onions, black olives, mozzarella." },
       { name: "Chicken Bacon Ranch", price: "$8.25", desc: "Creamy ranch, marinated chicken, onions, green peppers, chopped bacon, mozzarella." },
@@ -31,7 +32,7 @@ const sections = [
     ],
   },
   {
-    id: "grinders", title: "Grinders", emoji: "🥖", desc: "All on white or wheat bread. Made fresh to order.",
+    id: "grinders", title: "Grinders", emoji: "🥖", img: "/images/grinder.svg", desc: "All on white or wheat bread. Made fresh to order.",
     items: [
       { name: "The Italian", price: "$7.89", desc: "Ham, sausage, salami, mushrooms, onions, green peppers, lettuce, tomatoes, mayo, cheese." },
       { name: "Steak Grinder", price: "$8.35", desc: "Thinly sliced seasoned steak, mushrooms, onions, green peppers, lettuce, tomatoes, mayo, cheese." },
@@ -40,7 +41,6 @@ const sections = [
       { name: "Chicken Bacon Ranch", price: "$7.99", desc: "Creamy ranch, chicken, chopped bacon, onions, green peppers, lettuce, tomatoes, cheese." },
       { name: "BBQ Chicken", price: "$7.99", desc: "BBQ sauce, marinated chicken, onions, green peppers, lettuce, tomatoes, cheese." },
       { name: "Meatball Grinder", price: "$7.89", desc: "Seasoned sliced meatballs, zesty tomato sauce, onions, green peppers, cheese." },
-      { name: "Stromboli Grinder", price: "$7.89", desc: "Italian sausage, zesty tomato sauce, onions, green peppers, banana peppers, cheese." },
       { name: "Ham & Cheese", price: "$7.49", desc: "Sliced ham, lettuce, tomatoes, mayo, cheese." },
       { name: "Turkey Grinder", price: "$7.49", desc: "Sliced turkey breast, lettuce, tomatoes, mayo, cheese." },
       { name: "Tuna Grinder", price: "$7.25", desc: "Tuna, onions, lettuce, tomatoes, mayo, cheese." },
@@ -52,7 +52,7 @@ const sections = [
     ],
   },
   {
-    id: "kalzones", title: "Kal-Zones & Strombolis", emoji: "🫓", desc: "Served with marinara dipping sauce.",
+    id: "kalzones", title: "Kal-Zones & Strombolis", emoji: "🫓", img: "/images/calzone.svg", desc: "Served with marinara dipping sauce.",
     items: [
       { name: "Veggie Calzone", price: "$6.75", desc: "Mushrooms, onions, green peppers, black olives & cheese." },
       { name: "Meat Calzone", price: "$6.99", desc: "Pepperoni, ground beef, bacon, sausage, ham, and cheese." },
@@ -62,7 +62,7 @@ const sections = [
     ],
   },
   {
-    id: "salads", title: "Fresh Salads", emoji: "🥗", desc: "Choice of deluxe dressings.",
+    id: "salads", title: "Fresh Salads", emoji: "🥗", img: "/images/salad.svg", desc: "Choice of deluxe dressings.",
     items: [
       { name: "Chef's Salad", price: "$7.35", desc: "Ham, turkey, salami, lettuce, tomatoes, onions, green peppers, mushrooms, cheddar." },
       { name: "Grilled Chicken Salad", price: "$7.35", desc: "Lettuce, tomatoes, onions, green peppers, mushrooms, marinated chicken, cheddar." },
@@ -75,14 +75,14 @@ const sections = [
     ],
   },
   {
-    id: "pasta", title: "Pasta Dishes", emoji: "🍝", desc: "Served with garlic cheese bread.",
+    id: "pasta", title: "Pasta Dishes", emoji: "🍝", img: "/images/pasta.svg", desc: "Served with garlic cheese bread.",
     items: [
       { name: "Chicken Alfredo", price: "$7.25", desc: "Oven baked chicken alfredo pasta." },
       { name: "Oven Baked Spaghetti", price: "$7.15", desc: "" },
     ],
   },
   {
-    id: "sides", title: "Sides & Extras", emoji: "🍟", desc: "Starters, sides, and something sweet.",
+    id: "sides", title: "Sides & Extras", emoji: "🍟", img: "/images/breadsticks.svg", desc: "Starters, sides, and something sweet.",
     items: [
       { name: "Cheesy Breadsticks", price: "$4.75", desc: "Melted garlic butter, parmesan, mozzarella & provolone." },
       { name: "Garlic Cheese Bread", price: "$3.50", desc: "Mancino's famous garlic cheese bread." },
@@ -91,13 +91,12 @@ const sections = [
       { name: "Nachos Supreme", price: "$4.99", desc: "Nacho chips, taco meat, onions, black olives, cheddar & mozzarella, tomatoes, lettuce." },
       { name: "Davis Loaded Fries", price: "$3.50", desc: "Topped with mozzarella & bacon." },
       { name: "Oven Baked Fries", price: "$2.50", desc: "" },
-      { name: "Oven Baked Onion Rings", price: "$2.50", desc: "" },
       { name: "Chicken Tenders", price: "$6.25", desc: "Oven baked chicken tenders." },
       { name: "Chocolate Chip Cookies", price: "$1.25", desc: "Made from scratch. Yes, really." },
     ],
   },
   {
-    id: "kids", title: "Kid Champions", emoji: "👶", desc: "All include a kids size drink.",
+    id: "kids", title: "Kid Champions", emoji: "👶", img: "/images/pizza.svg", desc: "All include a kids size drink.",
     items: [
       { name: "PB&J Pizza", price: "$4.25", desc: "Kid's peanut butter & jelly pizza." },
       { name: "Kids Pizza Slice", price: "$3.24", desc: "" },
@@ -105,7 +104,7 @@ const sections = [
     ],
   },
   {
-    id: "specials", title: "Specials", emoji: "🔥", desc: "Limited time and nightly deals.",
+    id: "specials", title: "Specials", emoji: "🔥", img: "/images/pizza.svg", desc: "Nightly deals worth knowing about.",
     items: [
       { name: "Nightly Special", price: "$19.99", desc: "Large 16\" pizza with three toppings and garlic cheese bread." },
     ],
@@ -116,14 +115,13 @@ export default function MenuPage() {
   return (
     <>
       {/* Hero */}
-      <div style={{ padding: "7rem 1.25rem 4rem", background: "linear-gradient(180deg, #0a0a0a 0%, var(--dark) 100%)", position: "relative" }}>
-        <div style={{ position: "absolute", inset: 0, background: "radial-gradient(ellipse 60% 50% at 50% 60%, rgba(196,30,42,0.07) 0%, transparent 70%)", pointerEvents: "none" }} />
-        <div className="container-md" style={{ textAlign: "center", position: "relative" }}>
+      <div style={{ padding: "7rem 1.25rem 4rem", background: "var(--off-white)", position: "relative", borderBottom: "1px solid var(--border)" }}>
+        <div className="container-md" style={{ textAlign: "center" }}>
           <span className="eyebrow" style={{ marginBottom: "0.6rem" }}>Mancino's Pizza & Grinders</span>
-          <h1 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: "clamp(2.5rem, 10vw, 5.5rem)", fontWeight: 900, color: "#fff", lineHeight: 1, margin: "0.5rem 0 1rem" }}>
+          <h1 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: "clamp(2.5rem, 10vw, 5.5rem)", fontWeight: 900, color: "var(--dark)", lineHeight: 1, margin: "0.5rem 0 1rem" }}>
             The Menu
           </h1>
-          <p style={{ fontFamily: "'Lato', Arial, sans-serif", color: "rgba(245,240,232,0.5)", fontSize: "clamp(0.9rem, 2.5vw, 1rem)", fontWeight: 300, lineHeight: 1.7, marginBottom: "1.75rem" }}>
+          <p style={{ fontFamily: "'Lato', Arial, sans-serif", color: "var(--muted)", fontSize: "clamp(0.9rem, 2.5vw, 1rem)", fontWeight: 300, lineHeight: 1.7, marginBottom: "1.75rem" }}>
             Made fresh daily. Order online for pickup or delivery.
           </p>
           <a href={ORDER_URL} target="_blank" rel="noopener noreferrer" className="btn-red">Order Online Now</a>
@@ -131,28 +129,34 @@ export default function MenuPage() {
       </div>
 
       {/* Menu sections */}
-      <div style={{ background: "var(--dark)", padding: "3rem 1.25rem 5rem" }}>
+      <div style={{ background: "var(--white)", padding: "3rem 1.25rem 5rem" }}>
         <div className="container-xl">
-          {sections.map(section => (
-            <div key={section.id} style={{ marginBottom: "4rem" }}>
-              {/* Section header */}
-              <div style={{ display: "flex", alignItems: "center", gap: "0.875rem", paddingBottom: "1rem", marginBottom: "1.5rem", borderBottom: "1px solid rgba(255,255,255,0.07)" }}>
-                <span style={{ fontSize: "1.75rem", flexShrink: 0 }}>{section.emoji}</span>
-                <div style={{ minWidth: 0 }}>
-                  <h2 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: "clamp(1.4rem, 3.5vw, 2rem)", fontWeight: 700, color: "#fff", lineHeight: 1.1 }}>{section.title}</h2>
-                  {section.desc && <p style={{ fontFamily: "'Lato', Arial, sans-serif", fontSize: "0.78rem", color: "rgba(255,255,255,0.35)", marginTop: "0.2rem", fontWeight: 300 }}>{section.desc}</p>}
+          {sections.map((section, si) => (
+            <div key={section.id} style={{ marginBottom: "5rem" }}>
+              {/* Section header with image */}
+              <div style={{ display: "grid", gridTemplateColumns: "1fr auto", alignItems: "center", gap: "2rem", paddingBottom: "1.25rem", marginBottom: "1.75rem", borderBottom: "2px solid var(--border)" }}>
+                <div>
+                  <div style={{ display: "flex", alignItems: "center", gap: "0.75rem", marginBottom: "0.3rem" }}>
+                    <span style={{ fontSize: "1.75rem" }}>{section.emoji}</span>
+                    <h2 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: "clamp(1.5rem, 3.5vw, 2rem)", fontWeight: 700, color: "var(--dark)", lineHeight: 1.1 }}>{section.title}</h2>
+                  </div>
+                  {section.desc && <p style={{ fontFamily: "'Lato', Arial, sans-serif", fontSize: "0.82rem", color: "var(--muted-2)", fontWeight: 300, paddingLeft: "2.6rem" }}>{section.desc}</p>}
+                </div>
+                {/* Section thumbnail */}
+                <div style={{ width: 80, height: 80, overflow: "hidden", background: "var(--light)", border: "1px solid var(--border)", flexShrink: 0, display: si > 5 ? "none" : "block" }}>
+                  <Image src={section.img} alt={section.title} width={80} height={80} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
                 </div>
               </div>
 
               {/* Items */}
               <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 280px), 1fr))", gap: "0.875rem" }}>
                 {section.items.map(item => (
-                  <div key={item.name} style={{ background: "var(--dark-2)", border: "1px solid rgba(255,255,255,0.06)", padding: "1.25rem", transition: "border-color 0.2s" }}>
-                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: "0.75rem", marginBottom: item.desc ? "0.4rem" : 0 }}>
-                      <span style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: "1rem", fontWeight: 700, color: "#fff", lineHeight: 1.2 }}>{item.name}</span>
-                      <span style={{ color: "#c41e2a", fontFamily: "'Playfair Display', Georgia, serif", fontSize: "1.05rem", fontWeight: 700, flexShrink: 0 }}>{item.price}</span>
+                  <div key={item.name} style={{ background: "var(--off-white)", border: "1px solid var(--border)", padding: "1.1rem 1.25rem" }}>
+                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: "0.75rem", marginBottom: item.desc ? "0.35rem" : 0 }}>
+                      <span style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: "1rem", fontWeight: 700, color: "var(--dark)", lineHeight: 1.2 }}>{item.name}</span>
+                      <span style={{ color: "var(--red)", fontFamily: "'Playfair Display', Georgia, serif", fontSize: "1rem", fontWeight: 700, flexShrink: 0 }}>{item.price}</span>
                     </div>
-                    {item.desc && <p style={{ fontFamily: "'Lato', Arial, sans-serif", fontSize: "0.82rem", color: "rgba(245,240,232,0.4)", lineHeight: 1.55, fontWeight: 300 }}>{item.desc}</p>}
+                    {item.desc && <p style={{ fontFamily: "'Lato', Arial, sans-serif", fontSize: "0.82rem", color: "var(--muted)", lineHeight: 1.55, fontWeight: 300 }}>{item.desc}</p>}
                   </div>
                 ))}
               </div>
@@ -160,15 +164,13 @@ export default function MenuPage() {
           ))}
 
           {/* Order CTA */}
-          <div style={{ background: "var(--red)", padding: "3rem 2rem", textAlign: "center", marginTop: "2rem" }}>
-            <h3 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: "clamp(1.5rem, 4vw, 2.25rem)", fontWeight: 700, color: "#fff", marginBottom: "0.75rem" }}>
-              Ready to Order?
-            </h3>
-            <p style={{ fontFamily: "'Lato', sans-serif", color: "rgba(255,255,255,0.8)", marginBottom: "1.75rem", fontWeight: 300, fontSize: "0.95rem" }}>
-              Order online for pickup or delivery — fast and easy.
+          <div style={{ background: "var(--red)", padding: "3rem 2rem", textAlign: "center" }}>
+            <h3 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: "clamp(1.5rem, 4vw, 2.25rem)", fontWeight: 700, color: "#fff", marginBottom: "0.75rem" }}>Ready to Order?</h3>
+            <p style={{ fontFamily: "'Lato', sans-serif", color: "rgba(255,255,255,0.85)", marginBottom: "1.75rem", fontWeight: 300, fontSize: "0.95rem" }}>
+              Order online for pickup or delivery.
             </p>
             <a href={ORDER_URL} target="_blank" rel="noopener noreferrer"
-              style={{ display: "inline-block", background: "#fff", color: "#c41e2a", fontFamily: "'Lato', Arial, sans-serif", fontSize: "0.78rem", fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", padding: "0.9rem 2.2rem", textDecoration: "none" }}>
+              style={{ display: "inline-block", background: "#fff", color: "var(--red)", fontFamily: "'Lato', Arial, sans-serif", fontSize: "0.78rem", fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", padding: "0.9rem 2.2rem", textDecoration: "none" }}>
               Order Now →
             </a>
           </div>

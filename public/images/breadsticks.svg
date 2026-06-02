@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#fdf8f0"/>
+  <ellipse cx="200" cy="190" rx="145" ry="22" fill="rgba(0,0,0,0.05)"/>
+  <rect x="90" y="120" width="38" height="88" rx="19" fill="#c88830" transform="rotate(-12 109 164)"/>
+  <rect x="90" y="120" width="38" height="88" rx="19" fill="#d89840" transform="rotate(-12 109 164)" opacity="0.5"/>
+  <rect x="138" y="108" width="38" height="95" rx="19" fill="#c88830" transform="rotate(-5 157 155)"/>
+  <rect x="138" y="108" width="38" height="95" rx="19" fill="#d89840" transform="rotate(-5 157 155)" opacity="0.5"/>
+  <rect x="185" y="105" width="38" height="98" rx="19" fill="#c88830" transform="rotate(2 204 154)"/>
+  <rect x="185" y="105" width="38" height="98" rx="19" fill="#d89840" transform="rotate(2 204 154)" opacity="0.5"/>
+  <rect x="232" y="108" width="38" height="95" rx="19" fill="#c88830" transform="rotate(8 251 155)"/>
+  <rect x="232" y="108" width="38" height="95" rx="19" fill="#d89840" transform="rotate(8 251 155)" opacity="0.5"/>
+  <rect x="275" y="115" width="38" height="88" rx="19" fill="#c88830" transform="rotate(14 294 159)"/>
+  <rect x="275" y="115" width="38" height="88" rx="19" fill="#d89840" transform="rotate(14 294 159)" opacity="0.5"/>
+  <ellipse cx="109" cy="122" rx="16" ry="8" fill="#e8b050" transform="rotate(-12 109 122)"/>
+  <ellipse cx="157" cy="110" rx="16" ry="8" fill="#e8b050" transform="rotate(-5 157 110)"/>
+  <ellipse cx="204" cy="107" rx="16" ry="8" fill="#e8b050" transform="rotate(2 204 107)"/>
+  <ellipse cx="251" cy="110" rx="16" ry="8" fill="#e8b050" transform="rotate(8 251 110)"/>
+  <ellipse cx="294" cy="117" rx="16" ry="8" fill="#e8b050" transform="rotate(14 294 117)"/>
+  <text x="200" y="272" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#a07040" letter-spacing="2">GARLIC & CHEESE</text>
+</svg>
